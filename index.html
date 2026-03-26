@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجري الاحترافي</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="login-screen" class="screen">
+        <div class="login-card">
+            <h1>مرحباً بك في متجرنا</h1>
+            <p>يرجى تسجيل الدخول للبدء بالتسوق</p>
+            <button id="loginBtn" class="google-btn">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G">
+                الدخول بواسطة جوجل
+            </button>
+        </div>
+    </div>
+
+    <div id="home-screen" class="screen" style="display: none;">
+        <header>
+            <div class="logo">متجري<span>.</span></div>
+            <div class="user-nav">
+                <span id="user-name"></span>
+                <img id="user-pic" src="" alt="profile">
+                <button id="logoutBtn">خروج</button>
+            </div>
+        </header>
+
+        <main class="container">
+            <section id="admin-section" style="display: none;" class="admin-box">
+                <h3>🛠 لوحة تحكم الإدارة</h3>
+                <div class="admin-form">
+                    <input type="text" id="pName" placeholder="اسم المنتج">
+                    <input type="number" id="pPrice" placeholder="السعر">
+                    <input type="text" id="pImage" placeholder="رابط الصورة">
+                    <button id="addBtn">إضافة المنتج للمتجر</button>
+                </div>
+            </section>
+
+            <section class="products">
+                <h2>منتجاتنا</h2>
+                <div class="grid" id="products-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
